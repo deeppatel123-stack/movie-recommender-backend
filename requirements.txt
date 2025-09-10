@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+python-multipart
+python-jose
+python-dotenv
+pydantic
+uvicorn
+starlette
+python-multipart
+scipy
