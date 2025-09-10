@@ -10,3 +10,4 @@ uvicorn
 starlette
 python-multipart
 scipy
+gunicorn
