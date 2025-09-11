@@ -14,9 +14,13 @@ class PredictResponse(BaseModel):
 
 app = FastAPI(title='Movie Recommender API')
 
+# ✅ CORS fix (allow frontend + local dev)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://movie-recommender-frontend.netlify.app"],  # apna frontend Netlify URL yaha daalo
+    allow_origins=[
+        "https://movie-recommender-frontend.netlify.app",  # deployed frontend
+        "http://localhost:5173"  # local dev frontend (vite default port)
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
