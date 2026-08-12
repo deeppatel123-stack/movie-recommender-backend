@@ -58,3 +58,7 @@ movie-recommender-backend/
 ├── requirements.txt
 ├── .gitignore
 └── README.md
+
+
+Developed by :-
+Deep Patel
